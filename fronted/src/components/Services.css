@@ -1,0 +1,35 @@
+.service { padding-block: 45px; 
+           background-color: #edfff1;
+}
+
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.service-item {
+  max-width: 235px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+}
+
+.service-item-icon { width: 45px; }
+
+.service-item-icon img { margin-inline: auto; }
+
+.service-item-title {
+  color: #333c56;
+  font-size: inherit;
+  font-weight: bolder;
+}
+.service-item-text{
+    color: #636872;
+    font-size: inherit;
+    
+}
